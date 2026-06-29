@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kadro Uygulaması - Gizlilik Politikası</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #111827;
+            --text-color: #f3f4f6;
+            --text-muted: #9ca3af;
+            --accent-color: #3b82f6;
+            --accent-hover: #2563eb;
+            --border-color: #1f2937;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            display: inline-block;
+            text-decoration: none;
+            letter-spacing: -1px;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--text-color);
+            margin-bottom: 8px;
+        }
+
+        .last-updated {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        main {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 6px;
+        }
+
+        p {
+            font-size: 15px;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-bottom: 12px;
+            padding-left: 10px;
+        }
+
+        li {
+            font-size: 15px;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        li::before {
+            content: "•";
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 18px;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .email-link {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .email-link:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 20px 10px;
+            }
+            main {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="#" class="logo">⚽ Kadro</a>
+            <h1>Gizlilik Politikası</h1>
+            <p class="last-updated">Son Güncelleme: Haziran 2026</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>1. Giriş</h2>
+                <p>Bu gizlilik politikası, "Kadro" mobil uygulamasının (bundan sonra "Uygulama" olarak anılacaktır) kullanıcılarına ait verilerin nasıl toplandığını, işlendiğini ve korunduğunu açıklar. Uygulamamızı kullanarak bu politikada belirtilen esasları kabul etmiş sayılırsınız.</p>
+            </section>
+
+            <section>
+                <h2>2. Toplanan Bilgiler</h2>
+                <p>Kadro uygulaması, halı saha ve takım organizasyonlarını kolaylaştırmak amacıyla çalışır. Bu doğrultuda kullanıcılar tarafından girilen veya oluşturulan şu veriler işlenmektedir:</p>
+                <ul>
+                    <li>Oyuncu isimleri ve mevkileri</li>
+                    <li>Oyuncu güç puanları</li>
+                    <li>Tercih edilen takım dizilişleri ve taktiksel tercihler</li>
+                    <li>Profil veya oyuncu kartı görseli eklenmesi durumunda, cihazınızdan seçtiğiniz fotoğraflar (Bu görseller tamamen yerel cihazınızda veya oluşturduğunuz oda içindeki arkadaşlarınızla paylaşılmak üzere Firestore veri tabanında saklanır).</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Verilerin Kullanımı ve Paylaşımı</h2>
+                <p>Toplanan tüm veriler yalnızca uygulama içi takım oluşturma, güç dengeleme, kimya uyumu analizi ve maç geçmişini saklama işlevleri için kullanılır. Verileriniz:</p>
+                <ul>
+                    <li>Kesinlikle üçüncü şahıslara satılmaz veya kiralanmaz.</li>
+                    <li>Reklam ağlarıyla veya pazarlama şirketleriyle paylaşılmaz.</li>
+                    <li>Sadece oluşturduğunuz veya katıldığınız özel odadaki diğer katılımcılar ile (oda içindeki takım ve oyuncu listelerini senkronize etmek amacıyla) güvenli bir şekilde paylaşılır.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Cihaz İzinleri</h2>
+                <p>Uygulama, oyunculara özel profil resimleri atayabilmeniz için cihazınızın Galeri/Fotoğraf kütüphanesine erişim izni talep edebilir. Bu izin tamamen isteğe bağlıdır ve sadece sizin seçtiğiniz görsellerin yerel olarak veya oda içinde gösterilmesi amacıyla kullanılır.</p>
+            </section>
+
+            <section>
+                <h2>5. Veri Güvenliği</h2>
+                <p>Kullanıcı verilerinin güvenliği bizim için son derece önemlidir. Firestore veri tabanında saklanan oda verileri şifrelenmiş SSL/TLS bağlantıları üzerinden iletilir ve yetkisiz erişimleri engellemek amacıyla Firebase Güvenlik Kuralları ile korunur.</p>
+            </section>
+
+            <section>
+                <h2>6. İletişim</h2>
+                <p>Bu gizlilik politikası hakkında sorularınız, geri bildirimleriniz veya veri silme talepleriniz için bizimle iletişime geçebilirsiniz:</p>
+                <p>E-posta: <a href="mailto:ramotiniapp@gmail.com" class="email-link">ramotiniapp@gmail.com</a></p>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2026 Kadro. Tüm hakları saklıdır.
+        </footer>
+    </div>
+</body>
+</html>
